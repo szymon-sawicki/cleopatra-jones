@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Villa Porroig",
+    "slug": "villa-porroig-1",
+    "price_label": "Od €15,000 / tydzień",
+    "capacity": "10 Gości",
+    "location_coords": "38.87, 1.34",
+    "is_active": true
+  },
+  "content": {
+    "heading": "Luksus i autorski design z widokiem na Morze Śródziemne",
+    "summary": "Wyjątkowa willa na klifie z panoramicznym widokiem na morze i bezpośrednim dostępem do plaży w jednej z najbardziej ekskluzywnych lokalizacji Ibizy.",
+    "description_paragraphs": [
+      "Villa Porroig reprezentuje szczyt śródziemnomorskiego luksusowego życia. Położona na dramatycznych klifach z widokiem na lazurowe wody Morza Balearskiego, ta architektoniczna perła oferuje niezrównaną fuzję współczesnego designu i naturalnego piękna.",
+      "Rezydencja posiada pięć sypialni z łazienkami, każda zaprojektowana jako prywatna oaza z oknami od podłogi do sufitu, które otwierają zapierające dech w piersiach widoki na morze. Apartament główny zajmuje całe piętro, z prywatnym tarasem i zewnętrznym prysznicem.",
+      "W sercu willi znajduje się basen infinity, który zdaje się płynnie łączyć z horyzontem. Przestrzenie zewnętrzne obejmują wiele tarasów, profesjonalną letnią kuchnię i ustronną ścieżkę prowadzącą do prywatnej zatoczki."
+    ],
+    "amenities_list": [
+      "Basen Infinity",
+      "Prywatne Zejście do Morza",
+      "Ochrona 24/7",
+      "Prywatny Szef Kuchni",
+      "Lądowisko dla Helikopterów",
+      "Kino Domowe",
+      "Piwnica Win",
+      "Spa i Strefa Wellness",
+      "System Smart Home",
+      "Ładowanie Pojazdów Elektrycznych"
+    ],
+    "images": {
+      "hero_alt": "Widok zachodu słońca nad basenem infinity w Villa Porroig",
+      "gallery_alts": {
+        "1.jpg": "Sypialnia główna z panoramicznym widokiem na morze",
+        "2.jpg": "Taras zewnętrzny ze śródziemnomorskim krajobrazem"
+      }
+    }
+  }
+}

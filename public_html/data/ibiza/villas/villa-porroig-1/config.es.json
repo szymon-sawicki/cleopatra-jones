@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Villa Porroig",
+    "slug": "villa-porroig-1",
+    "price_label": "Desde €15,000 / semana",
+    "capacity": "10 Huéspedes",
+    "location_coords": "38.87, 1.34",
+    "is_active": true
+  },
+  "content": {
+    "heading": "Lujo y diseño de autor frente al Mediterráneo",
+    "summary": "Una villa excepcional en un acantilado con vistas panorámicas al mar y acceso directo a la playa en una de las ubicaciones más exclusivas de Ibiza.",
+    "description_paragraphs": [
+      "Villa Porroig representa la cúspide de la vida de lujo mediterránea. Situada en dramáticos acantilados con vistas a las aguas azules del Mar Balear, esta obra maestra arquitectónica ofrece una fusión incomparable de diseño contemporáneo y belleza natural.",
+      "La residencia cuenta con cinco dormitorios en suite, cada uno diseñado como un santuario privado con ventanales del suelo al techo que enmarcan impresionantes vistas al mar. La suite principal ocupa toda la planta superior, con terraza privada y ducha exterior.",
+      "En el corazón de la villa se encuentra una piscina infinita que parece fusionarse perfectamente con el horizonte. Los espacios exteriores incluyen múltiples terrazas, una cocina de verano profesional y un sendero apartado que conduce a una cala privada."
+    ],
+    "amenities_list": [
+      "Piscina Infinita",
+      "Acceso Privado al Mar",
+      "Seguridad 24/7",
+      "Chef Privado Disponible",
+      "Helipuerto",
+      "Cine en Casa",
+      "Bodega de Vinos",
+      "Sala de Spa y Bienestar",
+      "Sistema de Casa Inteligente",
+      "Carga de Vehículos Eléctricos"
+    ],
+    "images": {
+      "hero_alt": "Vista del atardecer sobre la piscina infinita en Villa Porroig",
+      "gallery_alts": {
+        "1.jpg": "Dormitorio principal con vistas panorámicas al mar",
+        "2.jpg": "Terraza exterior con paisajismo mediterráneo"
+      }
+    }
+  }
+}

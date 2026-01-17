@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Villa Porroig",
+    "slug": "villa-porroig-1",
+    "price_label": "From €15,000 / week",
+    "capacity": "10 Guests",
+    "location_coords": "38.87, 1.34",
+    "is_active": true
+  },
+  "content": {
+    "heading": "Luxury and Author Design facing the Mediterranean",
+    "summary": "An exceptional clifftop villa with panoramic sea views and direct beach access in one of Ibiza's most exclusive locations.",
+    "description_paragraphs": [
+      "Villa Porroig represents the pinnacle of Mediterranean luxury living. Perched on dramatic cliffs overlooking the azure waters of the Balearic Sea, this architectural masterpiece offers an unparalleled fusion of contemporary design and natural beauty.",
+      "The residence features five ensuite bedrooms, each designed as a private sanctuary with floor-to-ceiling windows framing breathtaking sea views. The master suite occupies the entire upper floor, complete with a private terrace and outdoor shower.",
+      "At the heart of the villa lies an infinity pool that appears to merge seamlessly with the horizon. The outdoor living spaces include multiple terraces, a professional summer kitchen, and a secluded path leading to a private cove."
+    ],
+    "amenities_list": [
+      "Infinity Pool",
+      "Private Sea Access",
+      "24/7 Security",
+      "Private Chef Available",
+      "Helipad",
+      "Home Cinema",
+      "Wine Cellar",
+      "Spa & Wellness Room",
+      "Smart Home System",
+      "Electric Vehicle Charging"
+    ],
+    "images": {
+      "hero_alt": "Sunset view over the infinity pool at Villa Porroig",
+      "gallery_alts": {
+        "1.jpg": "Master Bedroom with panoramic sea views",
+        "2.jpg": "Outdoor terrace with Mediterranean landscaping"
+      }
+    }
+  }
+}

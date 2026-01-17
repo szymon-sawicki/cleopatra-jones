@@ -1,1 +1,40 @@
-/.idea/
+# Dependencies
+/vendor/
+/node_modules/
+
+# Cache files
+/public_html/cache/master_index.json
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE/Editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Build artifacts
+/dist/
+/build/
+
+# Uploaded content (manage via FTP, not git)
+# Uncomment if you don't want to track sample data
+# /public_html/data/
